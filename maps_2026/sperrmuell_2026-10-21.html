@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6ffba15bc68ffc6d3ba7ba6c39ddaf39 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6ffba15bc68ffc6d3ba7ba6c39ddaf39" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6ffba15bc68ffc6d3ba7ba6c39ddaf39 = L.map(
+                "map_6ffba15bc68ffc6d3ba7ba6c39ddaf39",
+                {
+                    center: [49.0069, 8.4037],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1cc844dc5d2b0d41c3e7df6cc7ccd746 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1cc844dc5d2b0d41c3e7df6cc7ccd746.addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var marker_9a4fe39faf15c3e712dec68833c20b95 = L.marker(
+                [48.9997742, 8.3534835],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_bb2bcfe6445d8831509a8f6d9afcea7a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a1d7ec274e353cbc60a38763f19328c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba59485974acceedefb726c6740c8acb = $(`<div id="html_ba59485974acceedefb726c6740c8acb" style="width: 100.0%; height: 100.0%;">Altfeldstraße</div>`)[0];
+                popup_0a1d7ec274e353cbc60a38763f19328c.setContent(html_ba59485974acceedefb726c6740c8acb);
+            
+        
+
+        marker_9a4fe39faf15c3e712dec68833c20b95.bindPopup(popup_0a1d7ec274e353cbc60a38763f19328c)
+        ;
+
+        
+    
+    
+                marker_9a4fe39faf15c3e712dec68833c20b95.setIcon(icon_bb2bcfe6445d8831509a8f6d9afcea7a);
+            
+    
+            var marker_950e37bc8a9ce6cf2604cee72bcc9dc1 = L.marker(
+                [49.0009037, 8.3505233],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_6d12c1711c18ee07097d9142d1e64dab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04f7959ff8548bd2e438b0a3c7041c97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae6014465390abea85a2af81eee06a1f = $(`<div id="html_ae6014465390abea85a2af81eee06a1f" style="width: 100.0%; height: 100.0%;">Appenmühlstraße</div>`)[0];
+                popup_04f7959ff8548bd2e438b0a3c7041c97.setContent(html_ae6014465390abea85a2af81eee06a1f);
+            
+        
+
+        marker_950e37bc8a9ce6cf2604cee72bcc9dc1.bindPopup(popup_04f7959ff8548bd2e438b0a3c7041c97)
+        ;
+
+        
+    
+    
+                marker_950e37bc8a9ce6cf2604cee72bcc9dc1.setIcon(icon_6d12c1711c18ee07097d9142d1e64dab);
+            
+    
+            var marker_1bd98789ccd92d5e46caaf19ceb53feb = L.marker(
+                [49.0047625, 8.3512016],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_0e3da1a40983ed710ac6c746c9e0d360 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_965ad2380fa852f5a3d9fdb758d9bdf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79489017939fb46bd3704b85e30cca8b = $(`<div id="html_79489017939fb46bd3704b85e30cca8b" style="width: 100.0%; height: 100.0%;">Boettgestraße</div>`)[0];
+                popup_965ad2380fa852f5a3d9fdb758d9bdf5.setContent(html_79489017939fb46bd3704b85e30cca8b);
+            
+        
+
+        marker_1bd98789ccd92d5e46caaf19ceb53feb.bindPopup(popup_965ad2380fa852f5a3d9fdb758d9bdf5)
+        ;
+
+        
+    
+    
+                marker_1bd98789ccd92d5e46caaf19ceb53feb.setIcon(icon_0e3da1a40983ed710ac6c746c9e0d360);
+            
+    
+            var marker_cd88eeb4cecb1c016f952191b6221b5e = L.marker(
+                [49.001487049999994, 8.348151598295642],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_495f33efb9bb77c5987d45c00fc7a392 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa6403838bb77f464f5a3037305b4ef9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f47f67122d144b6e5951f9d31bbb2c7a = $(`<div id="html_f47f67122d144b6e5951f9d31bbb2c7a" style="width: 100.0%; height: 100.0%;">Charlottenplatz</div>`)[0];
+                popup_aa6403838bb77f464f5a3037305b4ef9.setContent(html_f47f67122d144b6e5951f9d31bbb2c7a);
+            
+        
+
+        marker_cd88eeb4cecb1c016f952191b6221b5e.bindPopup(popup_aa6403838bb77f464f5a3037305b4ef9)
+        ;
+
+        
+    
+    
+                marker_cd88eeb4cecb1c016f952191b6221b5e.setIcon(icon_495f33efb9bb77c5987d45c00fc7a392);
+            
+    
+            var marker_c2a3e87fdfd03a3f50404290a3e0e095 = L.marker(
+                [49.0019334, 8.3462738],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_6faed4a101f59d266569b17d40db44d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d696fda1cdb6f655710ea96645b445a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a3c10443f5959a887ef308705311cf3 = $(`<div id="html_6a3c10443f5959a887ef308705311cf3" style="width: 100.0%; height: 100.0%;">Charlottenstraße</div>`)[0];
+                popup_7d696fda1cdb6f655710ea96645b445a.setContent(html_6a3c10443f5959a887ef308705311cf3);
+            
+        
+
+        marker_c2a3e87fdfd03a3f50404290a3e0e095.bindPopup(popup_7d696fda1cdb6f655710ea96645b445a)
+        ;
+
+        
+    
+    
+                marker_c2a3e87fdfd03a3f50404290a3e0e095.setIcon(icon_6faed4a101f59d266569b17d40db44d7);
+            
+    
+            var marker_0f57a45407a574ea4b030a7b3fc8310f = L.marker(
+                [49.002714, 8.3535439],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_35593a8d9fcbddec476e41d4cc4533f8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_442c04459dde6db63820363898d84d08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fd92c6e542d2dc60d7677fb95a0bb08 = $(`<div id="html_5fd92c6e542d2dc60d7677fb95a0bb08" style="width: 100.0%; height: 100.0%;">Christian-Schneider-Straße</div>`)[0];
+                popup_442c04459dde6db63820363898d84d08.setContent(html_5fd92c6e542d2dc60d7677fb95a0bb08);
+            
+        
+
+        marker_0f57a45407a574ea4b030a7b3fc8310f.bindPopup(popup_442c04459dde6db63820363898d84d08)
+        ;
+
+        
+    
+    
+                marker_0f57a45407a574ea4b030a7b3fc8310f.setIcon(icon_35593a8d9fcbddec476e41d4cc4533f8);
+            
+    
+            var marker_ea93faf77161de5066d253b6f1b28dca = L.marker(
+                [49.0072989, 8.3564099],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_edae2528c423b5f0e863ce5adf685d2e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_020148ac9016ab442330e84fae5a7ef5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3381a77db9dc570ca15da4af3088fb1b = $(`<div id="html_3381a77db9dc570ca15da4af3088fb1b" style="width: 100.0%; height: 100.0%;">Durmersheimer Straße</div>`)[0];
+                popup_020148ac9016ab442330e84fae5a7ef5.setContent(html_3381a77db9dc570ca15da4af3088fb1b);
+            
+        
+
+        marker_ea93faf77161de5066d253b6f1b28dca.bindPopup(popup_020148ac9016ab442330e84fae5a7ef5)
+        ;
+
+        
+    
+    
+                marker_ea93faf77161de5066d253b6f1b28dca.setIcon(icon_edae2528c423b5f0e863ce5adf685d2e);
+            
+    
+            var marker_239ec104e0e91b7da12502186687f615 = L.marker(
+                [49.0000498, 8.3489506],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_6f7c7df083ba6e8709a5018a1deae152 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_01e82bf0e8f604c70a4a073801c67970 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22c8af6d87ee071fa87493ee5f0fceef = $(`<div id="html_22c8af6d87ee071fa87493ee5f0fceef" style="width: 100.0%; height: 100.0%;">Forchheimer Straße</div>`)[0];
+                popup_01e82bf0e8f604c70a4a073801c67970.setContent(html_22c8af6d87ee071fa87493ee5f0fceef);
+            
+        
+
+        marker_239ec104e0e91b7da12502186687f615.bindPopup(popup_01e82bf0e8f604c70a4a073801c67970)
+        ;
+
+        
+    
+    
+                marker_239ec104e0e91b7da12502186687f615.setIcon(icon_6f7c7df083ba6e8709a5018a1deae152);
+            
+    
+            var marker_6b985c91d02ba8998abdd14b73775731 = L.marker(
+                [49.0000672, 8.3510053],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_39f9689adee2adc5bb4d33a2b812700e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f21eaabb0dc5d77caf6413039d2396df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac3fe8248b8e0bc2f919dc739ed96f56 = $(`<div id="html_ac3fe8248b8e0bc2f919dc739ed96f56" style="width: 100.0%; height: 100.0%;">Gerstenstraße</div>`)[0];
+                popup_f21eaabb0dc5d77caf6413039d2396df.setContent(html_ac3fe8248b8e0bc2f919dc739ed96f56);
+            
+        
+
+        marker_6b985c91d02ba8998abdd14b73775731.bindPopup(popup_f21eaabb0dc5d77caf6413039d2396df)
+        ;
+
+        
+    
+    
+                marker_6b985c91d02ba8998abdd14b73775731.setIcon(icon_39f9689adee2adc5bb4d33a2b812700e);
+            
+    
+            var marker_2f919eb3ec4cb8fb3b66d690b32a8089 = L.marker(
+                [49.0011112, 8.35394],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_c9b04d6c61b6c443bf1b3c2a0333108c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b2dc72cf889422677018032db3a7abe2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abacfc393370d277d6cf3b4e8b5c15a3 = $(`<div id="html_abacfc393370d277d6cf3b4e8b5c15a3" style="width: 100.0%; height: 100.0%;">Hausackerstraße</div>`)[0];
+                popup_b2dc72cf889422677018032db3a7abe2.setContent(html_abacfc393370d277d6cf3b4e8b5c15a3);
+            
+        
+
+        marker_2f919eb3ec4cb8fb3b66d690b32a8089.bindPopup(popup_b2dc72cf889422677018032db3a7abe2)
+        ;
+
+        
+    
+    
+                marker_2f919eb3ec4cb8fb3b66d690b32a8089.setIcon(icon_c9b04d6c61b6c443bf1b3c2a0333108c);
+            
+    
+            var marker_d33fdb35aa14626bd768813e5306f9af = L.marker(
+                [49.001623, 8.3515351],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_13513cc228dd504f3492106518b6dbd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a838c3ea93d45beeb0afabf2fc4d658 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5026a0075d6b8ff4865c1e7c4c7b820a = $(`<div id="html_5026a0075d6b8ff4865c1e7c4c7b820a" style="width: 100.0%; height: 100.0%;">Heinrich-Spachholz-Straße</div>`)[0];
+                popup_4a838c3ea93d45beeb0afabf2fc4d658.setContent(html_5026a0075d6b8ff4865c1e7c4c7b820a);
+            
+        
+
+        marker_d33fdb35aa14626bd768813e5306f9af.bindPopup(popup_4a838c3ea93d45beeb0afabf2fc4d658)
+        ;
+
+        
+    
+    
+                marker_d33fdb35aa14626bd768813e5306f9af.setIcon(icon_13513cc228dd504f3492106518b6dbd3);
+            
+    
+            var marker_9dbfc6259e208f97cdf92f718aefba1b = L.marker(
+                [49.0017646, 8.3507132],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_b080dd830419a803ebf5951950e08d95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cbf1f2db86a98fc86be9ee4442e5f1db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b41b6fd48ab883438db95362316bf88d = $(`<div id="html_b41b6fd48ab883438db95362316bf88d" style="width: 100.0%; height: 100.0%;">Johannes-Schuster-Weg</div>`)[0];
+                popup_cbf1f2db86a98fc86be9ee4442e5f1db.setContent(html_b41b6fd48ab883438db95362316bf88d);
+            
+        
+
+        marker_9dbfc6259e208f97cdf92f718aefba1b.bindPopup(popup_cbf1f2db86a98fc86be9ee4442e5f1db)
+        ;
+
+        
+    
+    
+                marker_9dbfc6259e208f97cdf92f718aefba1b.setIcon(icon_b080dd830419a803ebf5951950e08d95);
+            
+    
+            var marker_ca3383e0689809d05bf8e1c3fe1b1893 = L.marker(
+                [49.0032421, 8.3503221],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_0384e3c8128dade538f49e6c5facef7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ffcd7f4d8e44c594756c19b68549324c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0203b93e3124eba84da46336322022cd = $(`<div id="html_0203b93e3124eba84da46336322022cd" style="width: 100.0%; height: 100.0%;">Konradin-Kreutzer-Straße</div>`)[0];
+                popup_ffcd7f4d8e44c594756c19b68549324c.setContent(html_0203b93e3124eba84da46336322022cd);
+            
+        
+
+        marker_ca3383e0689809d05bf8e1c3fe1b1893.bindPopup(popup_ffcd7f4d8e44c594756c19b68549324c)
+        ;
+
+        
+    
+    
+                marker_ca3383e0689809d05bf8e1c3fe1b1893.setIcon(icon_0384e3c8128dade538f49e6c5facef7e);
+            
+    
+            var marker_fc4c3da8e8859112cf2a18d3f845ccef = L.marker(
+                [49.000785, 8.3476097],
+                {
+}
+            ).addTo(map_6ffba15bc68ffc6d3ba7ba6c39ddaf39);
+        
+    
+            var icon_6bd7879cd8c7ad599603fc9a928e5cd1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56e0c152e986675f76273d7cddf4f4d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7fe118f73583ec4398b48374d4dd5be = $(`<div id="html_e7fe118f73583ec4398b48374d4dd5be" style="width: 100.0%; height: 100.0%;">Margarethenstraße</div>`)[0];
+                popup_56e0c152e986675f76273d7cddf4f4d4.setContent(html_e7fe118f73583ec4398b48374d4dd5be);
+            
+        
+
+        marker_fc4c3da8e8859112cf2a18d3f845ccef.bindPopup(popup_56e0c152e986675f76273d7cddf4f4d4)
+        ;
+
+        
+    
+    
+                marker_fc4c3da8e8859112cf2a18d3f845ccef.setIcon(icon_6bd7879cd8c7ad599603fc9a928e5cd1);
+            
+    
+            map_6ffba15bc68ffc6d3ba7ba6c39ddaf39.fitBounds(
+                [[48.9997742, 8.3534835], [49.0009037, 8.3505233], [49.0047625, 8.3512016], [49.001487049999994, 8.348151598295642], [49.0019334, 8.3462738], [49.002714, 8.3535439], [49.0072989, 8.3564099], [49.0000498, 8.3489506], [49.0000672, 8.3510053], [49.0011112, 8.35394], [49.001623, 8.3515351], [49.0017646, 8.3507132], [49.0032421, 8.3503221], [49.000785, 8.3476097]],
+                {}
+            );
+        
+</script>
+</html>

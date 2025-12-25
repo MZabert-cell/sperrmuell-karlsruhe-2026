@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Sperrmüll Karlsruhe 2026</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+}
+
+button {
+    margin: 4px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+#months, #dates {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+iframe {
+    width: 100%;
+    height: calc(100vh - 140px);
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Sperrmüll Karlsruhe 2026</h2>
+</header>
+
+<div id="months"></div>
+<div id="dates"></div>
+
+<iframe id="map"></iframe>
+
+<script>
+const MONTHS = {
+  "01": "Januar",
+  "02": "Februar",
+  "03": "März",
+  "04": "April",
+  "05": "Mai",
+  "06": "Juni",
+  "07": "Juli",
+  "08": "August",
+  "09": "September",
+  "10": "Oktober",
+  "11": "November",
+  "12": "Dezember"
+};
+
+const monthsDiv = document.getElementById("months");
+const datesDiv  = document.getElementById("dates");
+const mapFrame  = document.getElementById("map");
+
+fetch("dates.json")
+  .then(r => r.json())
+  .then(dates => {
+      const byMonth = {};
+
+      dates.forEach(d => {
+          const [y, m, day] = d.split("-");
+          if (!byMonth[m]) byMonth[m] = [];
+          byMonth[m].push(d);
+      });
+
+      Object.keys(byMonth).sort().forEach(m => {
+          const btn = document.createElement("button");
+          btn.textContent = MONTHS[m];
+          btn.onclick = () => showDates(m);
+          monthsDiv.appendChild(btn);
+      });
+
+      function showDates(month) {
+          datesDiv.innerHTML = "";
+          byMonth[month].forEach(d => {
+              const day = d.split("-")[2];
+              const btn = document.createElement("button");
+              btn.textContent = `${day}.${month}.2026`;
+              btn.onclick = () => {
+                  mapFrame.src = `maps_2026/sperrmuell_${d}.html`;
+              };
+              datesDiv.appendChild(btn);
+          });
+      }
+  })
+  .catch(err => {
+      monthsDiv.innerHTML = "Fehler beim Laden der Daten";
+      console.error(err);
+  });
+</script>
+
+</body>
+</html>
+
